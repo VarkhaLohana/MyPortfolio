@@ -1,0 +1,220 @@
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #FFF9E6, #E6F0D4);
+  color: #313647;
+  transition: 0.4s ease-in-out;
+}
+
+/* ===== DARK MODE ===== */
+body.dark {
+  background: #1B1F24;
+  color: #E0E6ED;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 600;
+  color: inherit;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #A8B88F;
+}
+
+/* Mobile menu icon */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Responsive menu */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    position: absolute;
+    right: 20px;
+    top: 70px;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+
+/* ===== Toggle Button ===== */
+.toggle-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: #A8B88F;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.toggle-btn:hover {
+  background: #4C5E6A;
+}
+
+/* ===== Header ===== */
+header {
+  background: linear-gradient(135deg, #313647, #4C5E6A);
+  padding: 90px 20px;
+  text-align: center;
+  color: white;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+header h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+header p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* ===== Section Base ===== */
+.section {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ===== About Box ===== */
+.about-box, .contact-box {
+  background: rgba(168, 184, 143, 0.25);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(49, 54, 71, 0.3);
+  transition: 0.4s ease-in-out;
+}
+
+/* Dark mode box fix */
+body.dark .about-box,
+body.dark .contact-box {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== Skills ===== */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill {
+  background: linear-gradient(135deg, #A8B88F, #4C5E6A);
+  padding: 12px 22px;
+  border-radius: 50px;
+  color: #FFF9E6;
+  font-weight: 600;
+  transition: transform 0.3s;
+}
+
+.skill:hover {
+  transform: scale(1.15);
+}
+
+/* ===== Project Cards ===== */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.project-card {
+  background: rgba(76, 94, 106, 0.25);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(49, 54, 71, 0.3);
+  transition: transform 0.4s, box-shadow 0.4s;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.6s forwards;
+}
+
+.project-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.project-card:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.project-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 12px 35px rgba(49, 54, 71, 0.5);
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: #4C5E6A;
+  color: #FFF9E6;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+  margin-top: 50px;
+}

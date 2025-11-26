@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">Varkha Lohana</div>
+
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <button class="toggle-btn" onclick="toggleTheme()">🌙 Dark Mode</button>
+</nav>
+
+<header>
+  <h1>Varkha Lohana</h1>
+  <p>Web Developer | Java Developer | Python Developer</p>
+</header>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <h2>About Me</h2>
+  <div class="about-box">
+    <p>
+      I'm a passionate developer skilled in creating modern, responsive and interactive websites. 
+      Experienced in HTML, CSS, JavaScript, Java, Python, SQL.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span class="skill">HTML</span>
+    <span class="skill">CSS</span>
+    <span class="skill">JavaScript</span>
+    <span class="skill">Java</span>
+    <span class="skill">Python</span>
+    <span class="skill">SQL</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <div class="project-card">
+      <h3>Personal Portfolio</h3>
+      <p>A fully responsive website with dark mode & animations.</p>
+      <a href="#">View Project</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Calculator App</h3>
+      <p>A JavaScript calculator with clean UI.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>To-Do List</h3>
+      <p>A dynamic to-do app with local storage.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+  <h2>Education</h2>
+  <div class="projects">
+
+    <div class="project-card">
+      <h3>Bachelor of Computer Science</h3>
+      <p>Virtual University of Pakistan (2022 - 2026)</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Intermediate (Pre-Engineering)</h3>
+      <p>Govt Girls Degree College Mithi (2018 - 2020)</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Matriculation (Science)</h3>
+      <p>Govt Girls High School Mithi West (2016 - 2018)</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <h2>Contact</h2>
+  <div class="contact-box">
+    <p><strong>Email:</strong> llohana408@gmail.com</p>
+    <p><strong>Location:</strong> Karachi</p>
+    <p><strong>GitHub:</strong> github.com/VarkhaLohana</p>
+    <p><strong>LinkedIn:</strong> 
+      <a href="https://www.linkedin.com/in/varkha-lohana-b70977318" target="_blank">
+        linkedin.com/in/varkha-lohana
+      </a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Varkha Lohana — All Rights Reserved
+</footer>
+
+<script>
+/* === Mobile Menu === */
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("open");
+}
+
+/* === Dark Mode Toggle === */
+function toggleTheme() {
+  document.body.classList.toggle("dark");
+  const btn = document.querySelector(".toggle-btn");
+  btn.textContent = document.body.classList.contains("dark")
+    ? "☀️ Light Mode"
+    : "🌙 Dark Mode";
+}
+</script>
+
+</body>
+</html>
